@@ -1,0 +1,9 @@
+python-dotenv
+streamlit
+groq
+duckduckgo-search
+wikipedia
+arxiv
+requests
+time
+youtube-search-python
